@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: junayed-tcp-web
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --workers 1 --threads 8 --timeout 120
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: WEB_PASSWORD
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true

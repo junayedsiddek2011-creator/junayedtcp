@@ -1,0 +1,15 @@
+requests
+httpx
+google
+protobuf
+pycryptodome
+psutil
+PyJWT
+urllib3
+protobuf-decoder
+pytz
+aiohttp
+cfonts
+google-play-scraper
+Flask>=3.0.0
+gunicorn>=22.0.0
