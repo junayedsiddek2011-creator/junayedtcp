@@ -2294,7 +2294,7 @@ async def TcPChaT(ip, port, AutHToKen, key, iv, ready_event, region,
 [B][C][9370DB]━━━━━━━━━━━━━━━"""
 
                     h9 = """[B][C][FFD700]════════════════
-[C][B][FFFFFF]★ S A M I  T C P   B O T ★
+[C][B][FFFFFF]★ J U N A Y E D  T C P   B O T ★
 [B][C][FFD700]════════════════
 [FF0000][B] LOL
 [B][C][FFD700]════════════════"""
@@ -2315,7 +2315,7 @@ async def TcPChaT(ip, port, AutHToKen, key, iv, ready_event, region,
                     msg = f"""[b][c]{get_random_color()} ═══ JUNAYED TCP BOT ═══
 [b][c][FFFFFF]━━━━━━━━━━━━━━━━━━━━━━━
 [b][c][FF00FF]🎯 Aᴠᴀɪʟᴀʙʟᴇ Bᴏᴛꜱ :
-[b][c][FFFFFF]✅ Pʀᴇᴍɪᴜᴍ Bᴏᴛꜱ
+[b][c][FFFFFF]✅ Like Bots
 [b][c][FFFFFF]✅ Gʟᴏʀʏ Bᴏᴛ
 [b][c][FFFFFF]✅ Fʀɪᴇɴᴅ Sᴩᴍ Bᴏᴛ
 [b][c][FFFFFF]✅ Cʟᴀɴ Bᴏᴛꜱ
